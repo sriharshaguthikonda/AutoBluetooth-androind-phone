@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/AutoBluetooth-androind-phone",
+    "generatedAt":  "2026-06-01T06:03:45.5941281Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  25181,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "3e9d8084b36d4a4904c8839981027de4750078ba",
+                     "path":  ".repo-intel/branches/remote-origin/master__3e9d8084b36d/repo-map-full.json",
+                     "bytes":  21934
+                 }
+             ]
+}
